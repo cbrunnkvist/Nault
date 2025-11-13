@@ -1,8 +1,8 @@
-import { CurrencySymbolPipe } from './currency-symbol.pipe';
+import { CurrencySymbolPipe } from "./currency-symbol.pipe";
 
-describe('CurrencySymbolPipe', () => {
-  it('create an instance', () => {
-    const pipe = new CurrencySymbolPipe();
+describe("CurrencySymbolPipe", () => {
+  it("create an instance", () => {
+    const pipe = new CurrencySymbolPipe("en-US");
     expect(pipe).toBeTruthy();
   });
 });
