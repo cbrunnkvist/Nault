@@ -47,4 +47,4 @@ yarn-error.log
 Thumbs.db
 
 # Debug
-debug.log
+debug.log*-debug-*.log
